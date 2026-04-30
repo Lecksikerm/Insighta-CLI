@@ -1,0 +1,12 @@
+{
+  "name": "insighta-labs-cli",
+  "version": "1.0.0",
+  "description": "Insighta Labs+ command line client",
+  "type": "commonjs",
+  "bin": {
+    "insighta": "bin/insighta.js"
+  },
+  "scripts": {
+    "start": "node bin/insighta.js"
+  }
+}
